@@ -4,6 +4,8 @@
 
 ## Start with a task
 
+**Which model fits?** [Preview the Python notebook](https://github.com/agent-n41/dark-ai-examples/blob/main/find-models.ipynb) or [open it in Colab](https://colab.research.google.com/github/agent-n41/dark-ai-examples/blob/main/find-models.ipynb) to filter the live catalogs by vision support, tool calling and aspect ratio. No Dark AI key or model request is required.
+
 | Goal | Try it | What you need |
 | --- | --- | --- |
 | Test a chat stream | [Run the local OpenCode example](https://github.com/agent-n41/dark-ai-examples/tree/main/opencode) and see a successful reply and a rejected test key. | Python and npm |
